@@ -231,4 +231,5 @@ The project helped develop practical experience in Python-based data analysis, d
 ---
 
 **Developed as part of the Data Analytics Internship at MaMo TechnoLabs LLP.**
-Author: Sarthak Patel
+
+**Author: Sarthak Patel**
